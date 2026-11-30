@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git worktrees",
+    "description": "On a Git workspace, open the workspace menu and choose Create worktree. An optional workspace name becomes the directory; otherwise the branch name is used. The directory is ~/.dsh/worktree/<HEAD commit hash>/<workspace name>. The create dialog can expand local and remote branches, search them, list newest creation times first, and check one out instead of creating a branch. Choose a listed worktree to open it as a workspace. Delete worktree removes the checkout directory and any empty commit directory. The branch is kept unless Also delete branch is checked. If that directory has uncommitted files or code, the dialog warns that those files will be deleted too. A new name that already exists as a branch or directory is refused. Turning the plugin off leaves directories and branches in place."
+  }
+}

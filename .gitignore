@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Package and test output
+*.tgz
+coverage/
+.nyc_output/
+
+# Local environment and logs
+.env
+.env.*
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
